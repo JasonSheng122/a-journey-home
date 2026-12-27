@@ -1,0 +1,28 @@
+{
+  "seconds": 32,
+  "caption": {
+    "description": "Original instrumental film score interlude with sound design, wide clean stereo, a weightless symphonic meditation over a subterranean solar roar. A live orchestra of soft bowed cellos, dark basses, French horn and shivering high strings in an immense natural space. Free slow adagio in D, alternating light and shadow. A single continuous breath from near silence through overwhelming grandeur back to near silence. Blend a distant crackling molten plasma rush with the orchestra at its peak. No percussion or beats, no speech, no singing."
+  },
+  "sections": [
+    {
+      "start": 0,
+      "end": 5,
+      "description": "Gradually emerge from silence with one long high harmonic, a low D rising underneath, like light."
+    },
+    {
+      "start": 5,
+      "end": 14,
+      "description": "Magnificent swelling of orchestral strings and slow, burnished horn chord. Distant moving bass rumble and a bright silky crackle crest together, then dissolve."
+    },
+    {
+      "start": 14,
+      "end": 23,
+      "description": "In the shadow, dark gauzy low strings and spacious, searching solo cello suspended over a soft pedal, almost silent."
+    },
+    {
+      "start": 23,
+      "end": 32,
+      "description": "A tender high shimmering viola answer floats upward, hovering in unresolved harmony with no rhythm. Return to silence naturally by the end."
+    }
+  ]
+}

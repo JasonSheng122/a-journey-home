@@ -1,0 +1,14 @@
+.DS_Store
+build/
+review/
+deliverables/
+submission/
+private/
+assets/sound/
+__pycache__/
+.env*
+*.zip
+*.mov
+*.mp4
+*.wav
+*.dat

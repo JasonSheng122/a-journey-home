@@ -1,0 +1,33 @@
+{
+  "seconds": 52,
+  "caption": {
+    "description": "A pristine wide stereo sound effects library reel for a wordless cosmic film. Five separate and distinctive effects, separated by silence. Rich deep bass at moderate levels with crisp, delicate highs and movement. Pure sound design, no music, no speech, no human noises. The last effect is a natural outdoor field recording."
+  },
+  "sections": [
+    {
+      "start": 0,
+      "end": 10,
+      "description": "A fine single glass tick, then a deep expanding pressure wave in slow motion with a fizzy dust tail, fades to silence."
+    },
+    {
+      "start": 10,
+      "end": 22,
+      "description": "A gigantic deep metallic creak descends in pitch, resonating like the hull of a submarine. Throbbing subsonic gravity tug becomes a roar sucked away suddenly to black."
+    },
+    {
+      "start": 22,
+      "end": 30,
+      "description": "A fine bright swarm of tiny ice crystals and granular debris tinkling and whipping close past our ears from left to right then silence."
+    },
+    {
+      "start": 30,
+      "end": 38,
+      "description": "A huge silky rushing wind flyby, like a distant jet passing overhead at night. Fade to silence."
+    },
+    {
+      "start": 38,
+      "end": 52,
+      "description": "A very real field recording of gentle ocean waves lapping on a pebbled shore. Two distant birds twitter right at the end, the wind softens."
+    }
+  ]
+}

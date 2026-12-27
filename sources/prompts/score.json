@@ -1,0 +1,48 @@
+{
+  "seconds": 180,
+  "caption": {
+    "description": "An original score for a wordless three minute planetarium film. Widescreen, luxurious, dynamic symphonic ambient slow-burn, a live chamber orchestra expanding to full symphonic strings against an immense electronic horizon. Around 60 bpm, free time. A fragile recurring motif of just three widely separated felt piano notes, D major shadowed by B minor, first on glass harmonics and finally like a child's music box. Extreme contrast between near silence, textured bass and glorious sweeping melody. Warm wood and rosin and hall air. Instrumental only, no voice, no trailer hits, no beat or drums. A single through-composed arc with an intimate piano ending."
+  },
+  "sections": [
+    {
+      "start": 0,
+      "end": 13,
+      "description": "Blackness. A bowed glass overtone expands into an enormous low, warm orchestral rush and dissipates into a distant breath."
+    },
+    {
+      "start": 13,
+      "end": 39,
+      "description": "Lonely piano notes in the void, slowly ascending shivering high string harmonics. First radiant legato theme blooms."
+    },
+    {
+      "start": 39,
+      "end": 54,
+      "description": "A vertiginous fall into ominous dissonant contrabass, low brass swell, almost stops."
+    },
+    {
+      "start": 54,
+      "end": 80,
+      "description": "Return of a glittering, delicate ascending piano figure, strings lift gently, swelling for the birth of the Sun."
+    },
+    {
+      "start": 80,
+      "end": 139,
+      "description": "Flowing expedition. Rolling shifting ostinato on violas and piano builds under a great slow soaring melody in french horns and strings. Enormous luminous orchestral peak at 116 then thin out to icy high sustained tones."
+    },
+    {
+      "start": 139,
+      "end": 148,
+      "description": "Fall away to silence. Hold the breath."
+    },
+    {
+      "start": 148,
+      "end": 170,
+      "description": "A soft intimate piano returns. As Earth appears the most tender, heart-stopping warm major resolution, resonant cello, high violins and slow French horns swelling in waves."
+    },
+    {
+      "start": 170,
+      "end": 180,
+      "description": "An exposed simple felt piano echoes the opening three notes. Resolve quietly. Let the last note die away naturally to silence."
+    }
+  ]
+}
